@@ -5,7 +5,7 @@
 ## 🔗 Демо
 
 - Посмотреть сайт: `github.com/ваш-ник/hellomovie` (ссылка на GitHub Pages)
-- Посмотреть макет: `figma.com/design/...` (ссылка на ваш макет)
+- Посмотреть макет: `https://www.figma.com/design/FgtrLJHi6oNT5nfvhTIssL/Movie-search--Made-by-Aktan-Bro-?node-id=0-232&t=IGMFJyp2pZC84hSm-1`
 
 ## 🛠 Технологии
 
@@ -61,7 +61,7 @@
 3. Откройте `script.js` и вставьте ключ:
 
    ```js
-   const apiKluch = "ВАШ_КЛЮЧ";
+   const apiKluch = "bffe4749";
    ```
 
 4. Откройте папку `hellomovie` в VS Code, нажмите правой кнопкой на `index.html` и выберите **Open with Live Server** (нужно расширение Live Server). Можно просто открыть `index.html` в браузере.
@@ -76,4 +76,4 @@
 
 ## 👩‍💻 Автор
 
-Aktan Bro, ваша группа
+Aktan Bro, SCA-25B
