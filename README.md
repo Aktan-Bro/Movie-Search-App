@@ -4,7 +4,7 @@
 
 ## 🔗 Демо
 
-- Посмотреть сайт: `github.com/ваш-ник/hellomovie` (ссылка на GitHub Pages)
+- Посмотреть сайт: `https://aktan-bro.github.io/Movie-Search-App/`
 - Посмотреть макет: `https://www.figma.com/design/FgtrLJHi6oNT5nfvhTIssL/Movie-search--Made-by-Aktan-Bro-?node-id=0-232&t=IGMFJyp2pZC84hSm-1`
 
 ## 🛠 Технологии
@@ -54,7 +54,7 @@
 1. Скачайте проект:
 
    ```bash
-   git clone https://github.com/ваш-ник/hellomovie.git
+   git clone https://github.com/Aktan-Bro/hellomovie.git
    ```
 
 2. Получите бесплатный API-ключ на [omdbapi.com/apikey.aspx](https://www.omdbapi.com/apikey.aspx). Ключ придёт на почту, его нужно подтвердить по ссылке из письма.
@@ -64,7 +64,7 @@
    const apiKluch = "bffe4749";
    ```
 
-4. Откройте папку `hellomovie` в VS Code, нажмите правой кнопкой на `index.html` и выберите **Open with Live Server** (нужно расширение Live Server). Можно просто открыть `index.html` в браузере.
+4. Откройте папку `Movie-Search` в VS Code, нажмите правой кнопкой на `index.html` и выберите **Open with Live Server** (нужно расширение Live Server). Можно просто открыть `index.html` в браузере.
 
 Без ключа поиск не заработает: сайт берёт все данные из OMDb.
 
